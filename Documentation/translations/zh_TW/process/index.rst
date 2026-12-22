@@ -40,16 +40,16 @@
 .. toctree::
    :maxdepth: 1
 
+   changes
    programming-language
    coding-style
+   maintainer-pgp-guide
    email-clients
+   applying-patches
    volatile-considered-harmful
 
 TODOList:
 
-* changes
-* maintainer-pgp-guide
-* applying-patches
 * backporting
 * adding-syscalls
 * botching-up-ioctls
@@ -65,19 +65,19 @@ TODOList:
    license-rules
    code-of-conduct
    code-of-conduct-interpretation
+   contribution-maturity-model
    kernel-enforcement-statement
    kernel-driver-statement
    stable-api-nonsense
    stable-kernel-rules
    management-style
+   researcher-guidelines
+   conclave
 
 TODOList:
 
-* contribution-maturity-model
-* researcher-guidelines
 * generated-content
 * coding-assistants
-* conclave
 
 處理缺陷
 --------
@@ -89,34 +89,33 @@ TODOList:
    :maxdepth: 1
 
    debugging/index
+   handling-regressions
    security-bugs
+   threat-model
+   cve
    embargoed-hardware-issues
-
-TODOList:
-
-* handling-regressions
-* threat-model
-* cve
 
 維護者資訊
 ----------
 
 如何找到會接受你補丁的人。
 
-TODOList:
+.. toctree::
+   :maxdepth: 1
 
-* maintainer-handbooks
-* maintainers
+   maintainer-handbooks
+   maintainers
 
 其他材料
 --------
 
 這裡是一些大多數開發者會感興趣的其他社群指南：
 
-TODOList:
+.. toctree::
+   :maxdepth: 1
 
-* kernel-docs
-* deprecated
+   kernel-docs
+   deprecated
 
 .. only::  subproject and html
 
