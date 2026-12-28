@@ -11,52 +11,44 @@
 有时，为了描述用户空间API并在代码和文档之间生成交叉引用，需要包含头文件和示例
 C代码。为用户空间API文件添加交叉引用还有一个好处：如果在文档中找不到相应符号，
 Sphinx将生成警告。这有助于保持用户空间API文档与内核更改同步。
-:ref:`parse_headers.py <parse_headers_zh>` 提供了生成此类交叉引用的一种方法。
-在构建文档时，必须通过Makefile调用它。有关如何在内核树中使用它的示例，请参阅
-``Documentation/userspace-api/media/Makefile`` 。
+使用\ :ref:`parse-headers.py <parse_headers_zh>`\ 可以生成这类交叉引用。
+构建文档时，``kernel-include``\ 指令启用\ ``:generate-cross-refs:``\ 选项后，
+也会使用同一个解析器。内核源码中的用法示例见
+``Documentation/userspace-api/media/cec/cec-header.rst``。
 
 .. _parse_headers_zh:
 
-parse_headers.py
-----------------
+tools/docs/parse-headers.py
+---------------------------
 
 脚本名称
 ~~~~~~~~
 
-
-parse_headers.py——解析一个C文件，识别函数、结构体、枚举、定义并对Sphinx文档
-创建交叉引用。
-
+``parse-headers.py``\ 解析C文件中的函数、结构体、枚举和宏定义，
+为Sphinx文档生成交叉引用。
 
 用法概要
 ~~~~~~~~
 
+::
 
-\ **parse_headers.py**\  [<选项>] <C文件> <输出文件> [<例外文件>]
+    tools/docs/parse-headers.py [-h] [-d] [-t] FILE_IN FILE_OUT [FILE_RULES]
 
-<选项> 可以是： --debug, --help 或 --usage 。
-
+``FILE_IN``\ 是输入的C文件（下文称<C文件>），
+``FILE_OUT``\ 是生成的RST文件（下文称<输出文件>），
+``FILE_RULES``\ 是可选的例外规则文件（下文称<例外文件>）。
 
 选项
 ~~~~
 
+``-h``、``--help``
+    显示帮助信息并退出。
 
+``-d``、``--debug``
+    提高调试输出的详细程度。可重复使用。
 
-\ **--debug**\
-
- 开启脚本详细模式，在调试时很有用。
-
-
-\ **--usage**\
-
- 打印简短的帮助信息并退出。
-
-
-
-\ **--help**\
-
- 打印更详细的帮助信息并退出。
-
+``-t``、``--toc``
+    在RST文件中生成目录表，而不是逐字文本块。
 
 说明
 ~~~~
@@ -70,7 +62,7 @@ parse_headers.py——解析一个C文件，识别函数、结构体、枚举、
 它能够识别定义、函数、结构体、typedef、枚举和枚举符号，并为它们创建交叉引用。
 它还能够区分用于指定Linux ioctl的 ``#define`` 。
 
-<例外文件> 包含两种类型的语句： \ **ignore**\  或 \ **replace**\ .
+<例外文件>支持三种语句：``ignore``、``replace``\ 和\ ``namespace``。
 
 ignore标记的语法为：
 
@@ -90,7 +82,14 @@ The \ **replace**\  味着它将为 \ **type**\ 类型的 \ **name**\ 符号生�
 用，但是它将使用 \ **new_value**\ 来取代默认的替换规则。
 
 
-这两种语句中， \ **type**\ 可以是以下任一项：
+``namespace``\ 语句的语法为::
+
+    namespace <namespace>
+
+它设置生成交叉引用时使用的C命名空间，例如\ ``namespace MC``。
+``replace``\ 规则可以覆盖这个命名空间。
+
+``ignore``\ 和\ ``replace``\ 语句中的\ ``type``\ 可以是以下任一项：
 
 
 \ **ioctl**\
