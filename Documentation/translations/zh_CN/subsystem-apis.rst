@@ -88,6 +88,7 @@ TODOList:
    PCI/index
    peci/index
    usb/index
+   bpf/index
 
 TODOList:
 
@@ -101,6 +102,5 @@ TODOList:
 * hwmon/index
 * accel/index
 * crypto/index
-* bpf/index
 * misc-devices/index
 * wmi/index
