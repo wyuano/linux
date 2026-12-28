@@ -16,11 +16,8 @@
 
    driver_development_debugging_guide
    gdb-kernel-debugging
+   kgdb
    userspace_debugging_guide
-
-TODOList:
-
-* kgdb
 
 特定子系統指南
 --------------
