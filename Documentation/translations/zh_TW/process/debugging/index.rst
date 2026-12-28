@@ -22,9 +22,10 @@
 特定子系統指南
 --------------
 
-TODOList:
+.. toctree::
+   :maxdepth: 1
 
-* media_specific_debugging_guide
+   media_specific_debugging_guide
 
 一般除錯建議
 ============
