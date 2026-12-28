@@ -39,13 +39,13 @@
    maintainer-pgp-guide
    email-clients
    applying-patches
+   backporting
    volatile-considered-harmful
+   botching-up-ioctls
 
 Todolist:
 
-* backporting
 * adding-syscalls
-* botching-up-ioctls
 
 政策指南与开发者声明
 --------------------
@@ -58,6 +58,7 @@ Todolist:
    license-rules
    code-of-conduct
    code-of-conduct-interpretation
+   contribution-maturity-model
    kernel-enforcement-statement
    kernel-driver-statement
    stable-api-nonsense
@@ -67,7 +68,6 @@ Todolist:
 
 Todolist:
 
-* contribution-maturity-model
 * generated-content
 * coding-assistants
 * conclave
@@ -106,10 +106,14 @@ Todolist:
 
 以下社区指南也与大多数开发者有关。
 
+.. toctree::
+   :maxdepth: 1
+
+   deprecated
+
 Todolist:
 
 * kernel-docs
-* deprecated
 
 .. only::  subproject and html
 
