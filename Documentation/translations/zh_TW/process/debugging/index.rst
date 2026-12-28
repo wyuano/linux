@@ -14,12 +14,12 @@
 .. toctree::
    :maxdepth: 1
 
+   driver_development_debugging_guide
    gdb-kernel-debugging
    userspace_debugging_guide
 
 TODOList:
 
-* driver_development_debugging_guide
 * kgdb
 
 特定子系統指南
@@ -53,7 +53,8 @@ Documentation/translations/zh_TW/process/debugging/userspace_debugging_guide.rst
 你能否輕易地替換有問題的模組，或安裝新的核心？
 
 若是如此，你可用的工具就多得多，相關工具請參見
-Documentation/process/debugging/driver_development_debugging_guide.rst 。
+Documentation/translations/zh_TW/process/debugging/driver_development_debugging_guide.rst
+一文。
 
 時序是否是影響因素？
 --------------------

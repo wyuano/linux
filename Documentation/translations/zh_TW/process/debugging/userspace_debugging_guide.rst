@@ -10,7 +10,7 @@
 
 本文件簡要介紹從使用者空間對 Linux 核心除錯的常用工具。
 針對驅動程式開發者的除錯建議，請見
-Documentation/process/debugging/driver_development_debugging_guide.rst
+Documentation/translations/zh_TW/process/debugging/driver_development_debugging_guide.rst
 一文。
 一般除錯建議請見 Documentation/translations/zh_TW/process/debugging/index.rst 。
 
@@ -82,8 +82,9 @@ Ftrace
 
 你也可以追蹤特定的事件，方法請見
 :ref:`使用事件追蹤 <trace/events:2. using event tracing>`。事件可以依照這裡的
-說明來定義：:ref:`建立自訂的 Ftrace 追蹤點
-<process/debugging/driver_development_debugging_guide:ftrace>`。
+說明來定義：
+Documentation/translations/zh_TW/process/debugging/driver_development_debugging_guide.rst
+的「建立自訂的 Ftrace 追蹤點」一節。
 
 完整的 Ftrace 事件追蹤文件請見 :doc:`/trace/events`
 
