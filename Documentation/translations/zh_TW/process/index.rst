@@ -47,12 +47,12 @@
    email-clients
    applying-patches
    volatile-considered-harmful
+   botching-up-ioctls
 
 TODOList:
 
 * backporting
 * adding-syscalls
-* botching-up-ioctls
 
 政策指南與開發者聲明
 --------------------
