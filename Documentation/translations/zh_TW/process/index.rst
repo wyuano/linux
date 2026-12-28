@@ -46,13 +46,13 @@
    maintainer-pgp-guide
    email-clients
    applying-patches
+   adding-syscalls
    volatile-considered-harmful
    botching-up-ioctls
 
 TODOList:
 
 * backporting
-* adding-syscalls
 
 政策指南與開發者聲明
 --------------------
