@@ -15,12 +15,12 @@
    :maxdepth: 1
 
    gdb-kernel-debugging
+   userspace_debugging_guide
 
 TODOList:
 
 * driver_development_debugging_guide
 * kgdb
-* userspace_debugging_guide
 
 特定子系統指南
 --------------
@@ -43,9 +43,9 @@ TODOList:
 你對機器的存取是否受到限制，或是無法中斷正在進行的執行？
 
 在這種情況下，你的除錯能力取決於發行版所提供的核心內建的除錯支援。
-Documentation/process/debugging/userspace_debugging_guide.rst 簡要介紹了在
-這種情況下可用的各種除錯工具。在大多數情況下，你可以查看/boot目錄中的
-設定檔，來確認你的核心具備哪些功能。
+Documentation/translations/zh_TW/process/debugging/userspace_debugging_guide.rst
+簡要介紹了在這種情況下可用的各種除錯工具。在大多數情況下，你可以查看/boot
+目錄中的設定檔，來確認你的核心具備哪些功能。
 
 我是否擁有系統的root存取權限？
 ------------------------------
