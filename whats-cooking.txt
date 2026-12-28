@@ -7,8 +7,8 @@ Subject: What's cooking in Chinese docs (Dec 2026, #02)
 
 Here are the topics for Chinese docs waiting to be merged.
 
-Copies of the source code to Chinese documentation development tree live
-in here:
+Copies of the source code to Chinese documentation development tree
+live in here:
 
     git://git.kernel.org/pub/scm/linux/kernel/git/alexs/linux.git
     https://git.kernel.org/pub/scm/linux/kernel/git/alexs/linux.git
@@ -19,21 +19,83 @@ Mirrors:
     https://mirrors.hust.edu.cn/git/kernel-doc-zh.git
     https://mirror.nju.edu.cn/git/kernel-doc-zh.git (experimental)
 
-Please report any mirror instability to linux-doc@vger.kernel.org
+With the integration branch 'docs-zh-seen' and all in-flight
+topics broken out:
 
-Happy holidays!
+    https://github.com/kernel-zh/linux-zh-next.git
 
 -------------------------------------------------------------------
 [Cooking]
 
-* Chenjia Lv 2026-12-23
+* Chen-Yu Yeh (2026-12-28) yeh/tw-seven-more-process
+  [PATCH 0/7] docs/zh_TW: process: add translations of 7 more documents
+  [PATCH 1/7] docs/zh_TW: process: add botching-up-ioctls.rst translation
+  [PATCH 2/7] docs/zh_TW: process: add adding-syscalls.rst translation
+  [PATCH 3/7] docs/zh_TW: process: add backporting.rst translation
+  [PATCH 4/7] docs/zh_TW: process: add userspace_debugging_guide.rst translation
+  [PATCH 5/7] docs/zh_TW: process: add driver_development_debugging_guide.rst translation
+  [PATCH 6/7] docs/zh_TW: process: add kgdb.rst translation
+  [PATCH 7/7] docs/zh_TW: process: add media_specific_debugging_guide.rst translation
+
+  Based on yuan/combine-two-series-with-tweaks.
+
+  Needs review.
+  source: <20261228000300.3179771-1-chenyou910331@gmail.com>
+
+
+* Chen-Yu Yeh & Weijie Yuan (2026-12-28) yuan/combine-two-series-with-tweaks
+  [PATCH 00/38] zh_TW process dir update
+  [PATCH 01/38] docs/zh_TW: process: sync 1.Intro.rst with the English original
+  [PATCH 02/38] docs/zh_TW: process: sync 2.Process.rst with the English original
+  [PATCH 03/38] docs/zh_TW: process: sync 4.Coding.rst with the English original
+  [PATCH 04/38] docs/zh_TW: process: sync 5.Posting.rst with the English original
+  [PATCH 05/38] docs/zh_TW: process: sync 6.Followthrough.rst with the English original
+  [PATCH 06/38] docs/zh_TW: process: sync 7.AdvancedTopics.rst with the English original
+  [PATCH 07/38] docs/zh_TW: process: sync 8.Conclusion.rst with the English original
+  [PATCH 08/38] docs/zh_TW: process: sync code-of-conduct-interpretation.rst with the English original
+  [PATCH 09/38] docs/zh_TW: process: sync code-of-conduct.rst with the English original
+  [PATCH 10/38] docs/zh_TW: process: sync gdb-kernel-debugging.rst with the English original
+  [PATCH 11/38] docs/zh_TW: process: sync development-process.rst with the English original
+  [PATCH 12/38] docs/zh_TW: process: sync email-clients.rst with the English original
+  [PATCH 13/38] docs/zh_TW: process: sync kernel-driver-statement.rst with the English original
+  [PATCH 14/38] docs/zh_TW: process: sync kernel-enforcement-statement.rst with the English original
+  [PATCH 15/38] docs/zh_TW: process: sync management-style.rst with the English original
+  [PATCH 16/38] docs/zh_TW: process: sync security-bugs.rst with the English original
+  [PATCH 17/38] docs/zh_TW: process: sync volatile-considered-harmful.rst with the English original
+  [PATCH 18/38] docs/zh_TW: process: sync 3.Early-stage.rst with the English original
+  [PATCH 19/38] docs/zh_TW: process: sync coding-style.rst with the English original
+  [PATCH 20/38] docs/zh_TW: process: sync embargoed-hardware-issues.rst with the English original
+  [PATCH 21/38] docs/zh_TW: process: sync howto.rst with the English original
+  [PATCH 22/38] docs/zh_TW: process: sync license-rules.rst with the English original
+  [PATCH 23/38] docs/zh_TW: process: sync stable-api-nonsense.rst with the English original
+  [PATCH 24/38] docs/zh_TW: process: sync submit-checklist.rst with the English original
+  [PATCH 25/38] docs/zh_TW: process: sync submitting-patches.rst with the English original
+  [PATCH 26/38] docs/zh_TW: process: add researcher-guidelines.rst translation
+  [PATCH 27/38] docs/zh_TW: process: add cve.rst translation
+  [PATCH 28/38] docs/zh_TW: process: add applying-patches.rst translation
+  [PATCH 29/38] docs/zh_TW: process: add maintainer-pgp-guide.rst translation
+  [PATCH 30/38] docs/zh_TW: process: add changes.rst translation
+  [PATCH 31/38] docs/zh_TW: process: add handling-regressions.rst translation
+  [PATCH 32/38] docs/zh_TW: process: add deprecated.rst translation
+  [PATCH 33/38] docs/zh_TW: process: add kernel-docs.rst translation
+  [PATCH 34/38] docs/zh_TW: process: add maintainer-handbooks.rst translation
+  [PATCH 35/38] docs/zh_TW: process: add contribution-maturity-model.rst translation
+  [PATCH 36/38] docs/zh_TW: process: add conclave.rst translation
+  [PATCH 37/38] docs/zh_TW: process: add threat-model.rst translation
+  [PATCH 38/38] docs/zh_TW: process: add maintainers.rst translation
+
+  Needs ack.
+  source: <cover.1798459083.git.wy@wyuan.org>
+
+
+* Chenjia Lv (2026-12-23) lv/cn-smart-scan
   [PATCH] docs/zh_CN: sync mm/ksm.rst with upstream
 
   Needs review.
   source: <20261223140435.15195-1-lvchenjia@163.com>
 
 
-* Yi Dongquan 2026-12-23
+* Yi Dongquan (2026-12-23) yi/cn-key-management
   [PATCH v5 0/4] docs/zh_CN: translate key management documentation
   [PATCH v5 1/4] docs/zh_CN: add eCryptfs encrypted keys translation
   [PATCH v5 2/4] docs/zh_CN: translate keys core documentation
@@ -44,7 +106,7 @@ Happy holidays!
   source: <tencent_718370F09AD53412DC2FA403E012DCA13009@qq.com>
 
 
-* Yikun Wei 2026-12-19
+* Yikun Wei (2026-12-19) wei/cn-four-process
   [PATCH v6 0/4] docs/zh_CN: Add four process translations
   [PATCH v6 1/4] docs/zh_CN: Add contribution maturity model translation
   [PATCH v6 2/4] docs/zh_CN: Add deprecated translation
@@ -55,7 +117,7 @@ Happy holidays!
   source: <20261219053319.6-1-YikunWei@126.com>
 
 
-* Xiongwei Song 2026-12-18
+* Xiongwei Song (2026-12-18) song/cn-rcu
   [PATCH v5 0/2] Add RCU docs Chinese translation
   [PATCH v5 1/2] docs/zh_CN: Add RCU/index.rst translation
   [PATCH v5 2/2] docs/zh_CN: Add RCU/whatisRCU.rst Chinese translation
@@ -64,7 +126,7 @@ Happy holidays!
   source: <20261218132107.5357-1-xiongwei.song@linux.dev>
 
 
-* Wu Ming Yi 2026-12-18
+* Wu Ming Yi (2026-12-18) wu/real-time-core-apt
   [PATCH] docs/zh_CN: add real-time core-api translation
 
   Waiting for response.
@@ -72,7 +134,7 @@ Happy holidays!
   source: <tencent_6A0C3F5F1675105A0D451A7C4A3F6A964108@qq.com>
 
 
-* Ronghan Yu 2026-12-17
+* Ronghan Yu (2026-12-17) yu/perf-security-and-bpf
   [PATCH v2 0/2] docs/zh_CN: translate perf security and LSM BPF docs
   [PATCH v2 1/2] docs/zh_CN: translate admin-guide/perf-security.rst
   [PATCH v2 2/2] docs/zh_CN: translate bpf/prog_lsm.rst
@@ -83,14 +145,14 @@ Happy holidays!
   source: <tencent_A38B491C4C139399835835E0F2FBC8BA0807@qq.com> #[1/2]
 
 
-* Zhao Zhengzhuo 2026-12-09
+* Zhao Zhengzhuo (2026-12-09) zhao/cn-mm-typo
   [PATCH v2] zh_CN/mm: fix a typo in memory-model.rst
 
   Reviewed by Dongliang Mu and Weijie Yuan.
   source: <78B5A9319679B446+20261209014913.1253574-1-zhaozhengzhuo@uniontech.com>
 
 
-* Yaoze Wang (Yunyun) 2026-12-06
+* Yaoze Wang (Yunyun) (2026-12-06)
   [PATCH v2] docs/zh_CN: Add i3c Chinese translation
 
   Can not be applied.
@@ -99,14 +161,14 @@ Happy holidays!
   source: <20261206132736.31-1-wangyaoze999@gmail.com>
 
 
-* Yiming Wang 2026-12-05
+* Yiming Wang (2026-12-05) wangym/cn-pi-futex
   [PATCH] docs/zh_CN: Add locking/pi-futex Chinese translation
 
   Needs review.
   source: <20261205215929.97891-1-yiming050305@gmail.com>
 
 
-* Shixiao Shi 2026-12-05
+* Shixiao Shi (2026-12-05) shi/cn-parse-headers
   [PATCH] docs/zh_CN: update parse-headers usage and example
 
   Waiting for response.
@@ -114,12 +176,22 @@ Happy holidays!
   source: <20261205153211.12748-1-shixiaoshi@shixiaoshi0417.com>
 
 
-* Zixin Wang 2026-11-28
+* Zixin Wang (2026-11-28) wangzx/cn-managed-irq
   [PATCH v3] docs/zh_CN: Add core-api/irq managed_irq Chinese translation
 
   Reviewed by Dongliang Mu.
   source: <20261128091723.983803-1-w1355457260@gmail.com>
 
+-------------------------------------------------------------------
+[Stalled]
+
+Some of these topics were listed here as soon as they appeared on
+linux-doc. Some have seen little progress since the last round of
+review. In other cases, the authors have rarely replied to review
+comments.
+
+These topics will be dropped from the queue soon unless otherwise
+noted.
 
 * Chen-Yu Yeh 2026-11-23
   [PATCH v2 00/25] docs/zh_TW: process: resync translations with the English originals
@@ -149,7 +221,7 @@ Happy holidays!
   [PATCH v2 24/25] docs/zh_TW: process: sync submit-checklist.rst with the English original
   [PATCH v2 25/25] docs/zh_TW: process: sync submitting-patches.rst with the English original
 
-  Will be replaced by a merged series.
+  Replaced by a merged series.
   source: <20261123110217.170025-1-chenyou910331@gmail.com>
 
 
@@ -169,7 +241,7 @@ Happy holidays!
   [PATCH v2 12/13] docs/zh_TW: process: add threat-model.rst translation
   [PATCH v2 13/13] docs/zh_TW: process: add maintainers.rst translation
 
-  Will be replaced by a merged series.
+  Replaced by a merged series.
   source: <20261123110637.172045-1-chenyou910331@gmail.com>
 
 
@@ -192,37 +264,6 @@ Happy holidays!
   This series should be marked as v2 while it didn't,
   and the thread is broken.
 
-  Waiting for response. && Expecting a reroll.
+  Waiting for response for too long, stalled.
   cf. <axKPO99n2n4Y6XxS@wyuan.org>
   source: <tencent_EF8DF9217CBE27B90C58FE6419DF3D1EC50A@qq.com> # 01/10
-
--------------------------------------------------------------------
-[Stalled]
-
-Some of these topics were listed here as soon as they appeared on
-linux-doc. Some have seen little progress since the last round of
-review. In other cases, the authors have rarely replied to review
-comments.
-
-These topics will be dropped from the queue soon unless otherwise
-noted.
-
-* Jiaming Ouyang 2026-10-28
-  [PATCH v4] docs/zh_CN: add Chinese translation for usb/ohci.rst
-
-  Waiting for response for too long, stalled.
-  cf. <fcabf691-cca4-477d-b387-e50467a41408@hust.edu.cn>
-  source: <20261028072643.32250-1-jiamingouyang13@gmail.com>
-
-
-* Yikun Wei 2026-10-20
-  [PATCH v3 0/5] docs/zh_CN: add fault-injection Chinese translations
-  [PATCH v3 1/5] docs/zh_CN: add fault-injection index Chinese translation
-  [PATCH v3 2/5] docs/zh_CN: add fault-injection Chinese translation
-  [PATCH v3 3/5] docs/zh_CN: add notifier-error-inject Chinese translation
-  [PATCH v3 4/5] docs/zh_CN: add nvme-fault-injection Chinese translation
-  [PATCH v3 5/5] docs/zh_CN: add provoke-crashes
-
-  Waiting for response for too long, stalled.
-  cf. <6baba360-6ee2-4195-91e4-d22c97d3c146@hust.edu.cn>
-  source: <SI2PPFCA6543649A166AABA54D11A931F7DDD672@SI2PPFCA6543649.apcprd04.prod.outlook.com>
